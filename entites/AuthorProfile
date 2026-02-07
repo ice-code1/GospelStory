@@ -1,0 +1,86 @@
+{
+  "name": "AuthorProfile",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string",
+      "description": "User ID reference"
+    },
+    "pen_name": {
+      "type": "string"
+    },
+    "bio": {
+      "type": "string"
+    },
+    "profile_image": {
+      "type": "string"
+    },
+    "legal_name": {
+      "type": "string"
+    },
+    "country": {
+      "type": "string"
+    },
+    "verification_status": {
+      "type": "string",
+      "enum": [
+        "none",
+        "pending",
+        "approved",
+        "rejected"
+      ],
+      "default": "none"
+    },
+    "verification_submitted_date": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "verification_rejection_reason": {
+      "type": "string"
+    },
+    "payout_method": {
+      "type": "string",
+      "enum": [
+        "bank",
+        "stripe",
+        "paystack",
+        "paypal"
+      ]
+    },
+    "payout_details": {
+      "type": "object",
+      "description": "Encrypted payout information"
+    },
+    "total_earnings": {
+      "type": "number",
+      "default": 0
+    },
+    "pending_payout": {
+      "type": "number",
+      "default": 0
+    },
+    "total_reads": {
+      "type": "number",
+      "default": 0
+    },
+    "total_books": {
+      "type": "number",
+      "default": 0
+    },
+    "accepts_copyright_terms": {
+      "type": "boolean",
+      "default": false
+    },
+    "accepts_revenue_split": {
+      "type": "boolean",
+      "default": false
+    },
+    "accepts_content_original": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "user_id"
+  ]
+}

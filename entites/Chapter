@@ -1,0 +1,62 @@
+{
+  "name": "Chapter",
+  "type": "object",
+  "properties": {
+    "book_id": {
+      "type": "string",
+      "description": "Parent book ID"
+    },
+    "title": {
+      "type": "string",
+      "description": "Chapter title"
+    },
+    "chapter_number": {
+      "type": "number",
+      "description": "Chapter order number"
+    },
+    "content": {
+      "type": "string",
+      "description": "Chapter content (rich text/markdown)"
+    },
+    "word_count": {
+      "type": "number",
+      "default": 0
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "submitted",
+        "approved",
+        "published",
+        "rejected"
+      ],
+      "default": "draft"
+    },
+    "rejection_reason": {
+      "type": "string"
+    },
+    "is_free": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether this chapter is free"
+    },
+    "reads": {
+      "type": "number",
+      "default": 0
+    },
+    "author_id": {
+      "type": "string"
+    },
+    "published_date": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "book_id",
+    "title",
+    "chapter_number",
+    "author_id"
+  ]
+}

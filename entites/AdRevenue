@@ -1,0 +1,45 @@
+{
+  "name": "AdRevenue",
+  "type": "object",
+  "properties": {
+    "book_id": {
+      "type": "string"
+    },
+    "author_id": {
+      "type": "string"
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "impressions": {
+      "type": "number",
+      "default": 0
+    },
+    "clicks": {
+      "type": "number",
+      "default": 0
+    },
+    "revenue": {
+      "type": "number",
+      "default": 0
+    },
+    "author_share": {
+      "type": "number",
+      "default": 0
+    },
+    "platform_share": {
+      "type": "number",
+      "default": 0
+    },
+    "paid_out": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "book_id",
+    "author_id",
+    "date"
+  ]
+}

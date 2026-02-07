@@ -1,0 +1,129 @@
+{
+  "name": "Book",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Book title"
+    },
+    "slug": {
+      "type": "string",
+      "description": "URL-friendly slug"
+    },
+    "description": {
+      "type": "string",
+      "description": "Book synopsis/description"
+    },
+    "cover_image": {
+      "type": "string",
+      "description": "Cover image URL"
+    },
+    "author_id": {
+      "type": "string",
+      "description": "Author user ID"
+    },
+    "author_name": {
+      "type": "string",
+      "description": "Author display name"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "fiction",
+        "devotional",
+        "biography",
+        "theology",
+        "self_help",
+        "poetry",
+        "children",
+        "young_adult",
+        "romance",
+        "mystery",
+        "historical"
+      ],
+      "description": "Book category"
+    },
+    "book_type": {
+      "type": "string",
+      "enum": [
+        "fully_free",
+        "partially_paid",
+        "fully_paid"
+      ],
+      "description": "Monetization type"
+    },
+    "free_chapters": {
+      "type": "number",
+      "default": 0,
+      "description": "Number of free chapters"
+    },
+    "price_per_chapter": {
+      "type": "number",
+      "default": 0,
+      "description": "Coin price per paid chapter"
+    },
+    "ads_enabled": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether ads are enabled (only for fully free)"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "submitted",
+        "approved",
+        "published",
+        "rejected"
+      ],
+      "default": "draft",
+      "description": "Book status"
+    },
+    "rejection_reason": {
+      "type": "string",
+      "description": "Reason for rejection if rejected"
+    },
+    "total_chapters": {
+      "type": "number",
+      "default": 0,
+      "description": "Total chapter count"
+    },
+    "published_chapters": {
+      "type": "number",
+      "default": 0,
+      "description": "Published chapter count"
+    },
+    "total_reads": {
+      "type": "number",
+      "default": 0,
+      "description": "Total read count"
+    },
+    "total_earnings": {
+      "type": "number",
+      "default": 0,
+      "description": "Total earnings in coins"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Book tags"
+    },
+    "is_featured": {
+      "type": "boolean",
+      "default": false
+    },
+    "published_date": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "title",
+    "author_id",
+    "author_name",
+    "category",
+    "book_type"
+  ]
+}

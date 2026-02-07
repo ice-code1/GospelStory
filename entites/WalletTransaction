@@ -1,0 +1,50 @@
+{
+  "name": "WalletTransaction",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "purchase",
+        "unlock",
+        "refund",
+        "ad_revenue",
+        "author_payout"
+      ]
+    },
+    "amount": {
+      "type": "number",
+      "description": "Positive for credits, negative for debits"
+    },
+    "description": {
+      "type": "string"
+    },
+    "reference_id": {
+      "type": "string",
+      "description": "Related entity ID (chapter, book, etc.)"
+    },
+    "reference_type": {
+      "type": "string",
+      "enum": [
+        "chapter",
+        "book",
+        "coin_package",
+        "ad"
+      ]
+    },
+    "payment_provider": {
+      "type": "string"
+    },
+    "payment_id": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "user_id",
+    "type",
+    "amount"
+  ]
+}

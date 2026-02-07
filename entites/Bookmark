@@ -1,0 +1,26 @@
+{
+  "name": "Bookmark",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string"
+    },
+    "book_id": {
+      "type": "string"
+    },
+    "chapter_id": {
+      "type": "string"
+    },
+    "scroll_position": {
+      "type": "number",
+      "default": 0
+    },
+    "note": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "user_id",
+    "book_id"
+  ]
+}

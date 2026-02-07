@@ -1,0 +1,30 @@
+{
+  "name": "ChapterPurchase",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string"
+    },
+    "chapter_id": {
+      "type": "string"
+    },
+    "book_id": {
+      "type": "string"
+    },
+    "coins_spent": {
+      "type": "number"
+    },
+    "author_share": {
+      "type": "number"
+    },
+    "platform_share": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "user_id",
+    "chapter_id",
+    "book_id",
+    "coins_spent"
+  ]
+}
